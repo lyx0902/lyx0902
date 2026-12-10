@@ -1,16 +1,11 @@
-# Hi there 👋
-
-I am Liu YuXiang,an agent-learning junior.
-
 # About me
 
 2022-2026 Get BEng Degree in **NJUST(Nanjing University of Science and Technology)**,majoring in Computer Science and Technology.
 
 2026-2028 Studying in **BJTU(Beijing Jiaotong University)**,majoring in Software Engineering,chasing the MEng Degree.
 
-- 🔭 I’m currently working on multi-agent system workflow development,studying database,harness engineering etc...
-- 🌼 I’m currently working on the project of **DataScience** at https://github.com/WwhdsOne/achievement-analytics .
-- 🌼 I’m currently working on the project of **HPC** at https://github.com/lyx0902/LinkRadar .
+- 🔭 I’m currently working on a **Coding Agent Harness** at [StellarWeaver](https://github.com/lyx0902/StellarWeaver) .
+- 🌼 I’m currently working on the **Antigravity Plugin of Skill-Graph Orchestrator Workflow** in [SkillWeave](https://github.com/lyx0902/skill-weave) .
 - 📫 How to reach me: liuyx26@bjtu.edu.cn or 922106840127@njust.edu.cn
 
 <p align="center">
