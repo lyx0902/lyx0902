@@ -48,6 +48,31 @@
 <section class="site-panel" id="projects" aria-labelledby="projects-title">
 <h2 class="section-title" id="projects-title" tabindex="-1"><span class="section-label">Projects</span></h2>
 <div class="section-body"><div class="proj-list">
+<article class="proj-card" data-project="SkillWeave">
+<div class="proj-overview">
+<a class="proj-thumb" href="https://github.com/lyx0902/skill-weave" target="_blank" rel="noopener noreferrer" aria-label="SkillWeave · Visit the GitHub repository"><img src="assets/img/SkillWeave.png" alt="SkillWeave skill graph workbench screenshot" loading="lazy" decoding="async"></a>
+<div class="proj-body">
+<div class="proj-head"><span class="proj-title">SkillWeave</span></div>
+<div class="proj-desc"><p>SkillWeave is a skill graph and workflow orchestration plugin for Antigravity. It turns local <code>SKILL.md</code> files into a searchable dependency graph for diagnosing missing dependencies, composing workflows across skill packs, and planning where to resume based on workspace artifacts.</p></div>
+<div class="proj-metadata">
+<p><span class="proj-meta-label">Type:</span> Open Source Project</p>
+<p><span class="proj-meta-label">GitHub:</span> <a href="https://github.com/lyx0902/skill-weave" target="_blank" rel="noopener noreferrer">https://github.com/lyx0902/skill-weave</a></p>
+</div>
+</div>
+</div>
+<details class="proj-details">
+<summary><span>Project details</span></summary>
+<div class="proj-details-content">
+<h3>Plugin for Local Skill Dependency Graphs and Visual Workflow Orchestration</h3>
+<p class="proj-details-stack"><strong>Tech stack: </strong>TypeScript, Node.js, React, Dagre, MCP / MCP Apps, Vitest</p>
+<section class="proj-detail-item"><h4>Multi-source scanning and graph construction</h4><p>Scans workspace, user, and installed plugin directories for <code>SKILL.md</code> files. Reuses parsed results based on file path, modification time, and size, then extracts sequences, dependencies, artifact handoffs, and replacement relationships into a typed directed graph.</p></section>
+<section class="proj-detail-item"><h4>Visual diagnostics and human review</h4><p>Shows upstream and downstream relationships in a bilingual workbench and flags missing skills, broken local references, deprecations, and dependency cycles. Stores grouping, edge edits, and workflow templates separately in <code>overlay.json</code>. Agent-proposed edges are validated and queued for review.</p></section>
+<section class="proj-detail-item"><h4>Bilingual search and on-demand loading</h4><p>Combines local BM25, bilingual term mapping, and aliases, with optional BGE-M3 vector search. Results include prerequisites and conflict alerts, and agents can load a full skill or a specific section when needed.</p></section>
+<section class="proj-detail-item"><h4>Cross-pack workflows and resume planning</h4><p>Composes skills from different packs into reusable templates with parameters, expected outputs, and human checkpoints. Uses workspace state and artifacts on disk to recommend a resume stage, identifies affected downstream steps from the selected stage, and generates execution instructions for the host agent.</p></section>
+<section class="proj-detail-item"><h4>Context slimming and CLI</h4><p>Exposes top-level entry points and can move selected eligible skills into a Vault with manifest-based restoration. Vaulted skills remain available on demand through MCP. A standalone CLI supports scanning, search, Mermaid / DOT export, and dependency checks for CI.</p></section>
+</div>
+</details>
+</article>
 <article class="proj-card" data-project="LinkRadar">
 <div class="proj-overview">
 <a class="proj-thumb" href="https://lyx0902.github.io/LinkRadar/" target="_blank" rel="noopener noreferrer" aria-label="LinkRadar · Visit live demo"><img src="assets/img/LinkRadar.png" alt="LinkRadar key node dashboard screenshot" loading="lazy" decoding="async"></a>

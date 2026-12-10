@@ -48,6 +48,31 @@
 <section class="site-panel" id="projects" aria-labelledby="projects-title">
 <h2 class="section-title" id="projects-title" tabindex="-1"><span class="section-label">项目</span></h2>
 <div class="section-body"><div class="proj-list">
+<article class="proj-card" data-project="SkillWeave">
+<div class="proj-overview">
+<a class="proj-thumb" href="https://github.com/lyx0902/skill-weave" target="_blank" rel="noopener noreferrer" aria-label="SkillWeave · 访问 GitHub 仓库"><img src="../assets/img/SkillWeave.png" alt="SkillWeave 技能图谱工作台截图" loading="lazy" decoding="async"></a>
+<div class="proj-body">
+<div class="proj-head"><span class="proj-title">SkillWeave</span></div>
+<div class="proj-desc"><p>SkillWeave 是一个面向 Antigravity 的技能图谱与工作流编排插件。它将本地 <code>SKILL.md</code> 组织成可搜索的依赖图，支持缺失依赖诊断、跨包流程编排，以及基于工作区产物的续跑规划。</p></div>
+<div class="proj-metadata">
+<p><span class="proj-meta-label">类型：</span> Open Source Project</p>
+<p><span class="proj-meta-label">GitHub：</span> <a href="https://github.com/lyx0902/skill-weave" target="_blank" rel="noopener noreferrer">https://github.com/lyx0902/skill-weave</a></p>
+</div>
+</div>
+</div>
+<details class="proj-details">
+<summary><span>项目详情</span></summary>
+<div class="proj-details-content">
+<h3>本地技能依赖图谱与可视化编排插件</h3>
+<p class="proj-details-stack"><strong>技术栈：</strong>TypeScript、Node.js、React、Dagre、MCP / MCP Apps、Vitest</p>
+<section class="proj-detail-item"><h4>多源扫描与依赖建图</h4><p>扫描工作区、用户目录和已安装插件中的 <code>SKILL.md</code>，按文件路径、修改时间和大小复用解析结果。从 Markdown 和 Frontmatter 中提取调用顺序、依赖、产物交接及替代关系，组织成带类型的有向图。</p></section>
+<section class="proj-detail-item"><h4>可视化诊断与人工审阅</h4><p>在中英文工作台中展示上下游关系，标出缺失技能、失效的本地文件引用、弃用项和依赖环。分组、连线和流程模板独立保存在 <code>overlay.json</code>，Agent 提出的新连线经校验后进入待审队列。</p></section>
+<section class="proj-detail-item"><h4>双语检索与按需加载</h4><p>以本地 BM25、双语术语映射和别名支持中英文查找，可选接入 BGE-M3 向量检索。搜索结果附带前置依赖与冲突提示，Agent 可按需读取技能全文或指定章节。</p></section>
+<section class="proj-detail-item"><h4>跨包编排与续跑规划</h4><p>将不同技能包中的步骤编排为可复用模板，记录参数、预期产物和人工检查点。结合工作区状态和磁盘产物推荐续跑阶段，从选定阶段计算受影响的下游范围，并生成交给宿主 Agent 的执行指令。</p></section>
+<section class="proj-detail-item"><h4>上下文裁剪与 CLI</h4><p>支持仅向宿主暴露顶层入口，将选定的可移动技能移入 Vault 并支持按清单恢复。Vault 中的技能仍可通过 MCP 按需读取。独立 CLI 提供扫描、搜索、Mermaid / DOT 导出和可接入 CI 的依赖检查。</p></section>
+</div>
+</details>
+</article>
 <article class="proj-card" data-project="LinkRadar">
 <div class="proj-overview">
 <a class="proj-thumb" href="https://lyx0902.github.io/LinkRadar/" target="_blank" rel="noopener noreferrer" aria-label="LinkRadar · 访问项目演示"><img src="../assets/img/LinkRadar.png" alt="LinkRadar 关键节点观察台页面截图" loading="lazy" decoding="async"></a>
