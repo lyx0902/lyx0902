@@ -5,7 +5,7 @@
 2026-2028 Studying in **BJTU(Beijing Jiaotong University)**,majoring in Software Engineering,chasing the MEng Degree.
 
 - 🔭 I’m currently working on a **Coding Agent Harness** at [StellarWeaver](https://github.com/lyx0902/StellarWeaver) .
-- 🌼 I’m currently working on the **Antigravity Plugin of Skill-Graph Orchestrator Workflow** in [SkillWeave](https://github.com/lyx0902/skill-weave) .
+- 🌼 I’m currently working on the **Antigravity Plugin of Skill-Graph Orchestrator Workflow** at [SkillWeave](https://github.com/lyx0902/skill-weave) .
 - 📫 How to reach me: liuyx26@bjtu.edu.cn or 922106840127@njust.edu.cn
 
 <p align="center">
