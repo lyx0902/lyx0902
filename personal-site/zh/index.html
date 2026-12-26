@@ -48,6 +48,31 @@
 <section class="site-panel" id="projects" aria-labelledby="projects-title">
 <h2 class="section-title" id="projects-title" tabindex="-1"><span class="section-label">项目</span></h2>
 <div class="section-body"><div class="proj-list">
+<article class="proj-card" data-project="WizardCard">
+<div class="proj-overview">
+<a class="proj-thumb" href="https://lyx0902.github.io/WizardCard/" target="_blank" rel="noopener noreferrer" aria-label="WizardCard · 访问在线演示"><img src="../assets/img/WizardCard.png" alt="WizardCard 浅蓝极简实战牌桌界面截图" loading="lazy" decoding="async"></a>
+<div class="proj-body">
+<div class="proj-head"><span class="proj-title">WizardCard</span></div>
+<div class="proj-desc"><p>WizardCard 是《巫师牌》的跨平台实现，支持多种规则变体和 25 周年特殊牌。项目内置 6 位风格各异的 AI 对手，支持 Windows 客户端与网页端联机，手牌采用端到端加密。</p></div>
+<div class="proj-metadata">
+<p><span class="proj-meta-label">类型：</span> Open Source Project</p>
+<p><span class="proj-meta-label">GitHub：</span> <a href="https://github.com/lyx0902/WizardCard" target="_blank" rel="noopener noreferrer">https://github.com/lyx0902/WizardCard</a></p>
+</div>
+</div>
+</div>
+<details class="proj-details">
+<summary><span>项目详情</span></summary>
+<div class="proj-details-content">
+<h3>全规则吃墩卡牌引擎、ISMCTS 策略 AI 与零后端加密联机桌面应用</h3>
+<p class="proj-details-stack"><strong>技术栈：</strong>TypeScript、React、Electron、Vite、Tailwind CSS、Framer Motion、WebCrypto API、Supabase Realtime、Web Audio API、Vitest</p>
+<section class="proj-detail-item"><h4>不可变规则引擎与全变体状态机</h4><p>采用纯函数 Reducer（<code>applyGameAction</code>）和确定性种子洗牌实现 3–6 人完整规则，覆盖标准局、AMIGO 锦标赛、精选 6 轮、公开/隐藏/绝密叫分、±1 禁平、官方加拿大规则及首轮预见盲牌。完整建模 25 周年 7 张特殊牌（巨龙、仙女、炸弹、狼人、杂耍者、云朵、变形怪）及炸弹、云朵与杂耍者同时触发时的连锁裁定。</p></section>
+<section class="proj-detail-item"><h4>公平记牌与 ISMCTS 多性格 AI</h4><p>所有 AI 决策前均强制经由 <code>getVisibleStateForPlayer</code> 屏蔽隐藏手牌与未公开叫分。记牌器逐墩推断对手缺门（在杂耍者传牌后自动重置）并追踪狼人换走的明牌；叫分阶段融合解析概率与蒙特卡洛整轮模拟（首轮预见采用未知牌库精确遍历），出牌阶段以 38 ms 为时间预算运行缺门约束采样的根节点 UCB1 ISMCTS，并通过 5 维参数区分从休闲启发式到大师级阻击的 6 种牌风。</p></section>
+<section class="proj-detail-item"><h4>零后端跨端联机与端到端手牌加密</h4><p>采用房主权威主机模式结合 Supabase Realtime 的 Broadcast 与 Presence 通道，无需自建服务器与公网 IP，使 Windows 桌面 <code>.exe</code> 与 GitHub Pages 网页版可同桌对局。房主按席位执行 <code>getClientVisibleState</code> 脱敏并通过浏览器原生 WebCrypto 协商逐人独立的 ECDH P-256 与 AES-GCM-256 会话密钥加密同步状态，同时支持刷新令牌重连、掉线 AI 临时托管与免配置的本机 <code>BroadcastChannel</code> 多标签回路。</p></section>
+<section class="proj-detail-item"><h4>双主题桌面交互与零依赖程序化音效</h4><p>内置 60 张原版 AMIGO 实绘卡面、7 张纪念特殊牌与支持 1:1 放大翻页的 68 张卡牌图鉴，所有界面组件按 <code>localPlayerId</code> 顺时针旋转牌桌视角，并提供真理之书记分簿与多玩家 SVG 积分走势图。浅蓝极简主题通过样式表动态挂载与卸载实现与经典翡翠主题的物理隔离，音频层基于 Web Audio API 实时合成 16 种桌面与奥术音效，本地持久化采用 Electron 原子写入与浏览器 <code>localStorage</code> 双适配。</p></section>
+<section class="proj-detail-item"><h4>自动化回归验证与双端持续发布</h4><p>使用 Vitest 构建 40 项自动化测试，覆盖规则边界、反作弊状态裁剪、ECDH 加密联机握手、身份防冒充、断线重连与 AI 托管流程。120 局全变体随机压测（1,032 轮、36,207 次 AI 决策）零报错且峰值单步延迟控制在 11 ms 内；4 人对称座次对照中大师维克多均分 248.4、精准命中率 67.5%，休闲露娜的对应数据为 149.1 与 55.9%。仓库集成 GitHub Actions，支持网页版自动部署至 GitHub Pages 及标签触发 Windows 便携版自动打包发版。</p></section>
+</div>
+</details>
+</article>
 <article class="proj-card" data-project="SkillWeave">
 <div class="proj-overview">
 <a class="proj-thumb" href="https://github.com/lyx0902/skill-weave" target="_blank" rel="noopener noreferrer" aria-label="SkillWeave · 访问 GitHub 仓库"><img src="../assets/img/SkillWeave.png" alt="SkillWeave 技能图谱工作台截图" loading="lazy" decoding="async"></a>

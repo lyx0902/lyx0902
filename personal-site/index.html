@@ -48,6 +48,31 @@
 <section class="site-panel" id="projects" aria-labelledby="projects-title">
 <h2 class="section-title" id="projects-title" tabindex="-1"><span class="section-label">Projects</span></h2>
 <div class="section-body"><div class="proj-list">
+<article class="proj-card" data-project="WizardCard">
+<div class="proj-overview">
+<a class="proj-thumb" href="https://lyx0902.github.io/WizardCard/" target="_blank" rel="noopener noreferrer" aria-label="WizardCard · Visit live demo"><img src="assets/img/WizardCard.png" alt="WizardCard live tabletop interface screenshot" loading="lazy" decoding="async"></a>
+<div class="proj-body">
+<div class="proj-head"><span class="proj-title">WizardCard</span></div>
+<div class="proj-desc"><p>WizardCard brings the Wizard trick-taking game to Windows and the web. It supports multiple rule variants, 25th Anniversary cards, six AI opponents, and cross-platform play with end-to-end hand encryption.</p></div>
+<div class="proj-metadata">
+<p><span class="proj-meta-label">Type:</span> Open Source Project</p>
+<p><span class="proj-meta-label">GitHub:</span> <a href="https://github.com/lyx0902/WizardCard" target="_blank" rel="noopener noreferrer">https://github.com/lyx0902/WizardCard</a></p>
+</div>
+</div>
+</div>
+<details class="proj-details">
+<summary><span>Project details</span></summary>
+<div class="proj-details-content">
+<h3>Full-Rule Trick-Taking Engine, ISMCTS AI Personas, and Zero-Backend Encrypted Multiplayer</h3>
+<p class="proj-details-stack"><strong>Tech stack: </strong>TypeScript, React, Electron, Vite, Tailwind CSS, Framer Motion, WebCrypto API, Supabase Realtime, Web Audio API, Vitest</p>
+<section class="proj-detail-item"><h4>Immutable rules engine and variant state machine</h4><p>Built a pure functional reducer (<code>applyGameAction</code>) with deterministic seeded dealing for 3–6 players, supporting Standard, AMIGO Tournament, and Special 6 schedules alongside Open, Hidden, and Secret bidding, ±1 and Canadian restrictions, and Foresight Round 1. Models all seven 25th Anniversary special cards (Dragon, Fairy, Bomb, Werewolf, Juggler, Cloud, Shapeshifter) including chained Bomb, Cloud, and Juggler interactions.</p></section>
+<section class="proj-detail-item"><h4>Fair card tracking and parameterized ISMCTS AI</h4><p>Routes every AI turn through <code>getVisibleStateForPlayer</code> so opponents never access hidden hands or unrevealed bids. Tracks void suits incrementally (resetting after Juggler passes) and publicly swapped Werewolf cards, combines analytical distributions with Monte Carlo round rollouts for exact-EV bidding (plus full unseen-card enumeration in Foresight Round 1), and runs root-UCB1 ISMCTS with void-suit constraints and a 38 ms search budget. Five parameters shape the six playing styles.</p></section>
+<section class="proj-detail-item"><h4>Zero-backend cross-play and E2E hand encryption</h4><p>Uses a host-authoritative architecture over Supabase Realtime Broadcast and Presence so Windows desktop executables and GitHub Pages browser clients join the same 3–6 seat rooms without a dedicated backend or cloud IP. Masks state per seat via <code>getClientVisibleState</code> and encrypts each peer’s payload with ephemeral WebCrypto ECDH P-256 and AES-GCM-256 keys, paired with reconnect tokens, host-toggled temporary AI takeover, and a zero-config <code>BroadcastChannel</code> local loopback.</p></section>
+<section class="proj-detail-item"><h4>Dual-theme UI and procedural desktop audio</h4><p>Ships with 60 original AMIGO card faces, 7 Anniversary cards, a 68-card 1:1 lightbox gallery, clockwise seat rotation anchored to <code>localPlayerId</code>, and a Truth Pad ledger with an interactive SVG score trajectory chart. Isolates the Azure Minimalist and Emerald Classic themes via dynamic stylesheet mounting, synthesizes 16 tabletop and arcane sound cues via the Web Audio API with zero external audio assets, and persists profiles using atomic Electron JSON writes with <code>localStorage</code> fallback.</p></section>
+<section class="proj-detail-item"><h4>Automated verification and dual-target CI/CD</h4><p>Verified with 40 Vitest tests spanning rule edge cases, anti-cheat masking, ECDH-encrypted room synchronization, action ownership checks, reconnects, and AI takeover. A 120-game multi-variant fuzz suite (1,032 rounds, 36,207 AI decisions) completed with zero errors and peak single-step latency under 11 ms, while symmetric 4-player benchmarks showed Master Viktor averaging 248.4 points (67.5% exact bids) versus Casual Luna at 149.1 (55.9%). GitHub Actions automates both GitHub Pages web deployment and tagged Windows x64 portable/unpacked releases.</p></section>
+</div>
+</details>
+</article>
 <article class="proj-card" data-project="SkillWeave">
 <div class="proj-overview">
 <a class="proj-thumb" href="https://github.com/lyx0902/skill-weave" target="_blank" rel="noopener noreferrer" aria-label="SkillWeave · Visit the GitHub repository"><img src="assets/img/SkillWeave.png" alt="SkillWeave skill graph workbench screenshot" loading="lazy" decoding="async"></a>
